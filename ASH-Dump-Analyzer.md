@@ -1,5 +1,15 @@
 # 快速启动
 
+## 2.0.x
+
+从 [ashda-2.0.1-bin.tar.gz](https://github.com/yuhere/py2aco/releases/download/ashda-2.0.x/ashda-2.0.1-bin.tar.gz) 下载，解压到适当的地方。
+
+Windows 解压后通过 `bin/ashda.cmd` 启动，MacOS/Linux 通过 `bin/ashda.sh` 启动。
+
+
+
+## 1.0.x
+
   + 如果使用的是 Firefox 或 IE，请直接点击 [这里](https://yuhere.github.io/py2aco/releases/ashda/jws.jnlp) 启动；
   + 如果使用的是 Chrome，点击 [这里](https://yuhere.github.io/py2aco/releases/ashda/jws.jnlp) 会提示下载，下载完成后通过资源管理器打开 jws.jnlp 启动；
   + 在 Mac 电脑上，需要先 [下载](https://yuhere.github.io/py2aco/releases/ashda/jws.jnlp)，然后双击通过 Finder 打开 jws.jnlp；
