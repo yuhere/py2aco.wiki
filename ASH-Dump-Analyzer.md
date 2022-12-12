@@ -4,9 +4,9 @@
 
 从 [ashda-2.0.1-bin.tar.gz](https://github.com/yuhere/py2aco/releases/download/ashda-2.0.x/ashda-2.0.1-bin.tar.gz) 下载，解压到适当的地方。
 
-Windows 解压后通过 `bin/ashda.cmd` 启动，MacOS/Linux 通过 `bin/ashda.sh` 启动。
+Windows 解压后通过 `bin\ashda.cmd` 启动，MacOS/Linux 通过 `bin/ashda.sh` 启动。
 
-
+> 2.0.x 需要安装 1.8 或以后版本的 JRE（或JDK）；它不再支持 Java Web Start的方式启动，取而代之的的是 `ashda.cmd` 和 `ashda. sh`。
 
 ## 1.0.x
 
