@@ -9,7 +9,7 @@ Windows 解压后通过 `bin\ashda.cmd` 启动，MacOS/Linux 通过 `bin/ashda.s
 > 需要注意的是：
 >   1. `2.0.x` 需要自行安装 1.8 或以后版本的 JRE（或JDK）；
 >   2. 不再支持 Java Web Start 的方式启动，所以也不再需要额外的设置。它通过 `ashda.cmd` 和 `ashda.sh` 启动；
->   3. 升级则通过 `bin\auto-updater.cmd` 和 `bin/auto-updater.sh`，如果需要使用代理则需要设置环境变量 `HTTP_PROXY` 设置；
+>   3. 通过 `bin\auto-updater.cmd` 和 `bin/auto-updater.sh` 进行升级，如果要使用代理则需要设置环境变量 `HTTP_PROXY=http://xxx.yy.com:80`；
 
 ## 1.0.x
 
