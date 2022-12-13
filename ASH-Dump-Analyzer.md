@@ -7,7 +7,7 @@
 Windows 解压后通过 `bin\ashda.cmd` 启动，MacOS/Linux 通过 `bin/ashda.sh` 启动。
 
 > 需要注意的是：
-> 1. 2.0.x 需要自行安装 1.8 或以后版本的 JRE（或JDK）；
+> 1. `2.0.x` 需要自行安装 1.8 或以后版本的 JRE（或JDK）；
 > 2. 不再支持 Java Web Start 的方式启动，所以也不再需要额外的设置。它通过 `ashda.cmd` 和 `ashda.sh` 启动；
 
 
