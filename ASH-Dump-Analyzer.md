@@ -11,7 +11,7 @@ Windows 解压后通过 `bin\ashda.cmd` 启动，MacOS/Linux 通过 `bin/ashda.s
 >   2. 不再支持 Java Web Start 的方式启动，所以也不再需要额外的设置。它通过 `ashda.cmd` 和 `ashda.sh` 启动；
 >   3. 通过 `bin\auto-updater.cmd` 和 `bin/auto-updater.sh` 进行升级，如果要使用代理则需要设置环境变量 `HTTP_PROXY=http://xxx.yy.com:80`；
 
-## 1.0.x << no longer update
+## 1.0.x `no longer update`
 
   + 如果使用的是 Firefox 或 IE，请直接点击 [这里](https://yuhere.github.io/py2aco/releases/ashda/jws.jnlp) 启动；
   + 如果使用的是 Chrome，点击 [这里](https://yuhere.github.io/py2aco/releases/ashda/jws.jnlp) 会提示下载，下载完成后通过资源管理器打开 jws.jnlp 启动；
