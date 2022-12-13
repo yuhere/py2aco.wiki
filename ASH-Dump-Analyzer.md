@@ -2,7 +2,7 @@
 
 ## 2.0.x
 
-从 [ashda-2.0.1-bin.tar.gz](https://github.com/yuhere/py2aco/releases/download/ashda-2.0.x/ashda-2.0.1-bin.tar.gz) 下载，并解压到适当的地方。
+下载 [ashda-2.0.1-bin.tar.gz](https://github.com/yuhere/py2aco/releases/download/ashda-2.0.x/ashda-2.0.1-bin.tar.gz)，并解压到适当的地方。
 
 Windows 解压后通过 `bin\ashda.cmd` 启动，MacOS/Linux 通过 `bin/ashda.sh` 启动。
 
