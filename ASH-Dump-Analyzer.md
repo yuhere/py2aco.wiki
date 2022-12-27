@@ -15,7 +15,7 @@ Windows 解压后通过 `bin\ashda.cmd` 启动，MacOS/Linux 解压后(`tar zxvf
 
 Windows：
 
-在 `bin\ashda.cmd` 右键，`发送到 -> 桌面快捷方式`。
+资源浏览器中在 `bin\ashda.cmd` 上右键, 选择`发送到 -> 桌面快捷方式`，在桌面上就可以看到了。
 
 MacOS：
 
