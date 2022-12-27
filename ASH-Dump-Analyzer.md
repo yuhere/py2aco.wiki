@@ -12,6 +12,17 @@ Windows 解压后通过 `bin\ashda.cmd` 启动，MacOS/Linux 通过 `bin/ashda.s
 >   2. 不再支持 Java Web Start 的方式启动，所以也不再需要额外的设置。它通过 `ashda.cmd` 和 `ashda.sh` 启动；
 >
 
+制作快捷方式：
+
+Windows：
+
+在 `bin\ashda.cmd` 右键，`发送到 -> 桌面快捷方式`。
+
+MacOS：
+
+1, 在 ashda.sh 上右键，修改打开方式为 `实用工具 -> 终端`，双击这个文件测试一下，正常的情况下应该可以看到它被启动；
+2, 在 ashda.sh 上右键，选择 `制作替身`，将生成的替身文件拖到桌面；
+
 ## 1.0.x `no longer update`
 
   + 如果使用的是 Firefox 或 IE，请直接点击 [这里](https://yuhere.github.io/py2aco/releases/ashda/jws.jnlp) 启动；
