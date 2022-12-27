@@ -2,7 +2,7 @@
 
 ## 2.0.x
 
-  1. 下载 [ashda-2.0.1-bin.tar.gz](https://github.com/yuhere/py2aco/releases/download/ashda-2.0.x/ashda-2.0.1-bin.tar.gz)，并解压到适当的地方。
+  1. 下载 [ashda-2.0.4-bin.tar.gz](https://github.com/yuhere/py2aco/releases/download/ashda-2.0.x/ashda-2.0.4-bin.tar.gz)，并解压到适当的地方。
   2. 通过 `bin\auto-updater.cmd` 和 `bin/auto-updater.sh` 升级到最新的版本，如果要使用代理则需要设置环境变量 `HTTP_PROXY=http://xxx.yy.com:80`；
 
 Windows 解压后通过 `bin\ashda.cmd` 启动，MacOS/Linux 通过 `bin/ashda.sh` 启动。
