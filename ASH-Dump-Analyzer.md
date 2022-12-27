@@ -5,12 +5,11 @@
   1. 下载 [ashda-2.0.4-bin.tar.gz](https://github.com/yuhere/py2aco/releases/download/ashda-2.0.x/ashda-2.0.4-bin.tar.gz)，并解压到适当的地方。
   2. 通过 `bin\auto-updater.cmd` 和 `bin/auto-updater.sh` 升级到最新的版本，如果要使用代理则需要设置环境变量 `HTTP_PROXY=http://xxx.yy.com:80`；
 
-Windows 解压后通过 `bin\ashda.cmd` 启动，MacOS/Linux 通过 `bin/ashda.sh` 启动。
+Windows 解压后通过 `bin\ashda.cmd` 启动，MacOS/Linux 解压后(`tar zxvf ashda-2.0.4-bin.tar.gz`)通过 `bin/ashda.sh` 启动。
 
 > 需要注意的是：
 >   1. `2.0.x` 需要自行安装 1.8 或以后版本的 JRE（或JDK）；
 >   2. 不再支持 Java Web Start 的方式启动，所以也不再需要额外的设置。它通过 `ashda.cmd` 和 `ashda.sh` 启动；
->
 
 #### 制作快捷方式：
 
