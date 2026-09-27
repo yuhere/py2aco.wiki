@@ -164,7 +164,9 @@ MacOS：
 
 # 其它参考
 
-  + [脚本化 Shell 交互命令](https://github.com/yuhere/py2web/wiki/%E8%84%9A%E6%9C%AC%E5%8C%96-%60Shell-%E4%BA%A4%E4%BA%92%E5%91%BD%E4%BB%A4%60)
+  + [脚本化 Shell 交互命令](https://github.com/yuhere/py2web/wiki/01.-%E8%84%9A%E6%9C%AC%E5%8C%96-%22Shell-%E5%91%BD%E4%BB%A4%E4%BA%A4%E4%BA%92%22)
   + 如果您的 Windows 上没有安装 JRE，可以在 [这里](https://github.com/yuhere/py2aco/releases/download/1.1.30/ashda_with_JRE.7z) 下载，它包含了JRE，解压即用，可以省去 policy 文件的设置
+
+
 
 
